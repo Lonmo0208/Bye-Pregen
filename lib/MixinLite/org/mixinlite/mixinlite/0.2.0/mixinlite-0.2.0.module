@@ -1,0 +1,100 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.mixinlite",
+    "module": "mixinlite",
+    "version": "0.2.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "mixinlite-0.2.0.jar",
+          "url": "mixinlite-0.2.0.jar",
+          "size": 36374,
+          "sha512": "33a328557c0cbc2d2cb0f9eac12dd908b2b1e612e10d5d2e150ed4376d255540b49f121b7145a1b81c57f694714dc7042a74998fb29dfec5ad4f3ad7f14dcd40",
+          "sha256": "83abbe95311d9ec77ce4e91cd2a31fd8e50f835cc7b7e484d2f98703db3b44b2",
+          "sha1": "f5ce1bb71f731b8d93c8fff53cf8ecf95629b407",
+          "md5": "c79f0ae6801da5df7e88b8b8b8ffae3f"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "mixinlite-0.2.0.jar",
+          "url": "mixinlite-0.2.0.jar",
+          "size": 36374,
+          "sha512": "33a328557c0cbc2d2cb0f9eac12dd908b2b1e612e10d5d2e150ed4376d255540b49f121b7145a1b81c57f694714dc7042a74998fb29dfec5ad4f3ad7f14dcd40",
+          "sha256": "83abbe95311d9ec77ce4e91cd2a31fd8e50f835cc7b7e484d2f98703db3b44b2",
+          "sha1": "f5ce1bb71f731b8d93c8fff53cf8ecf95629b407",
+          "md5": "c79f0ae6801da5df7e88b8b8b8ffae3f"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "mixinlite-0.2.0-sources.jar",
+          "url": "mixinlite-0.2.0-sources.jar",
+          "size": 20895,
+          "sha512": "31f8d158d0164cc65a91e21ff05e75419b07687e40a89f8a6b5945fb57399e0c054159a75c986897acf21e596f3b9ed0828a008920b32ad610f345d315362f9c",
+          "sha256": "c372660a0593a71067247115b86804ba8f2d5b853efc8f1ce111e9fa5c22bd10",
+          "sha1": "9e55193ca0fc79f29fafc19303877458df38cd76",
+          "md5": "99009969ba2f98bb3f67fbc180e2041a"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "mixinlite-0.2.0-javadoc.jar",
+          "url": "mixinlite-0.2.0-javadoc.jar",
+          "size": 108344,
+          "sha512": "72cdfe6550aca6e943810ed05d5fc3635f2eacbaf449b16bda5d1bf22fd68cbda0572cfeda6b4e1571b4594a0ed6c6e8836a2c925b993885b4dc3fd205cdb017",
+          "sha256": "7a4158720bea6c2714abf6b37269921a21c7fc4db2c7f5d7b44e0a3f8585a136",
+          "sha1": "ebcf3b50c06daca9b3a626db4080659d038f6e13",
+          "md5": "e42345595967bc3322a150065a6a7614"
+        }
+      ]
+    }
+  ]
+}

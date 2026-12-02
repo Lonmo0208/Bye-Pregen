@@ -8,6 +8,14 @@ pluginManagement {
     }
 
     repositories {
+        maven {
+            name = 'LocalNeoForge'
+            url = uri('file:///E:/NeoFobric/repo')
+        }
+        maven {
+            name = 'LocalMixinLite'
+            url = uri('file:///E:/NeoFobric/Bye-Pregen/lib/MixinLite')
+        }
         gradlePluginPortal()
         mavenCentral()
         maven {

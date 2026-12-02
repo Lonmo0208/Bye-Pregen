@@ -4,6 +4,14 @@ plugins {
 }
 
 repositories {
+    maven {
+        name = 'LocalNeoForge'
+        url = uri('file:///E:/NeoFobric/repo')
+    }
+    maven {
+        name = 'LocalMixinLite'
+        url = uri('file:///E:/NeoFobric/Bye-Pregen/lib/MixinLite')
+    }
     mavenCentral()
     maven { url = 'https://moepus.github.io/MixinLite/' }
     maven { url = 'https://api.modrinth.com/maven' }

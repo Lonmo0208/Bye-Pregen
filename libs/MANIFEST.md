@@ -17,4 +17,4 @@ Status definitions:
 
 | File | Status | Purpose |
 | --- | --- | --- |
-| `voxy-0.2.15-beta+1.21.1-neoforge.jar` | build-input | NeoForge build from `https://github.com/m3t4f1v3/voxy` commit `b4746ab9`; `common/build.gradle` compiles the Voxy world-conversion compatibility mixin against it, because Voxy has no 26.3 build yet. |
+| `voxy-0.2.20-beta-5b68d09.jar` | build-input | Voxy 0.2.20 (26.3) build used by the 26.3 mod set (sha1 `c43f382637198595714d8e6317ae256d84b5a9b8`); `common/build.gradle` compiles the Voxy world-conversion compatibility mixin against it. Its `WorldConversionFactory.convert(..., boolean, long)` descriptor and `Mapper` helpers match the mixin's target. |
